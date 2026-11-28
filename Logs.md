@@ -1,3 +1,5 @@
+### 28 nov
+- er zitten nog veel bugs in de menu interactie. wel alle controller logica nu er in gezet en een muis herkenning er in gezet [dus hij switcht tussen muis en controller]. Echter zitten er nog wel wat kinderziektes in. zo zijn bvb nu de shoulder acties in de settings menu's niet meer werkend. IPV de menu interactie doet deze nu de spelerinteractie > nakijken.
 ### 25 nov
 - paar bugs gehaald uit menu interactie
 - menus gaan ofwel terug naar main ofwel naar in game, afhankelijk van vanuit waar het wordt aangeroepen
