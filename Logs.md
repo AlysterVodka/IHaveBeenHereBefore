@@ -1,3 +1,11 @@
+### 29nov
+- notitie over de savegame: er is inderdaad een savegame altijd, want de usersettings worden ook opgeslagen daarin. misschien is dit niet handig.
+	- aparte savegame gemaakt voor settings - voorzie problemen anders met new games
+	- functie heet: load game settings data	
+- aantal verbeteringen ein simplificaties in de bools toegevoegd: blijft finicky en de muis cursor wil maar niet verdwijnen. niet getest in build.
+- bijna alle bugs eruit gehaald. alleen set focus werkt niet altijd als de speler B drukt --> hij verloor de memory van de menuingame variable, heb hem handmatig alle widget laten verwijderen en opnieuw alles gespawned.
+	- focus doet het nu alleen niet meer bij terugkomen in menu --> deed het vgm eerst wel, maar heb iet saan gepast. morgen verder naar kijken
+	- 
 ### 28 nov
 - er zitten nog veel bugs in de menu interactie. wel alle controller logica nu er in gezet en een muis herkenning er in gezet [dus hij switcht tussen muis en controller]. Echter zitten er nog wel wat kinderziektes in. zo zijn bvb nu de shoulder acties in de settings menu's niet meer werkend. IPV de menu interactie doet deze nu de spelerinteractie > nakijken.
 ### 25 nov
