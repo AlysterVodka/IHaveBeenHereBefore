@@ -1,6 +1,14 @@
 ### 1 dec 2026
 - ok de menu knoppen werken nu voor zowel muis als controller. er is alleen 1 probleem als het menu een paar keer aan is geweest, dan verliest hij de HUD. 
 - ook wordt de savegame niet herkend / als er 1 level is gespeeld, dan komt er geen continue in het hoofdmenu.
+	- het lijkt er op dat level progress niet goed wordt opgeslagen in de game instance manager. want er is wel een savegame aanwezig.
+	- ok weird: stage 2 added, maar stage2 print gewoon false. dus daar gaat iets niet helemaal goed. ook is er een denkfout met de levels: als het level eindigt moet hij opslaan welke afgemaakt is, niet als hij begint, want dan zou je alle levels kunnen skippen en zo naar het eindlevel gaan - oh wacht, vgm had ik dat gedaan door previous level te fetchen. maar ook dit is cheatgevoelig. beter an het eind van elke game een triggerbox gebruiken zodat ik vanuit daar de 'updategameprogress' in gameinstancemanager kan aanroepen. #fixed - ik heb ook de gameinstance manager opnieuw moeten aanroepen in het menu, die verloor hem ergens in het proces [ waarom, no idea]. 
+	- continue wordt nu gezien als ik 1 game speel. moet nog uitzoeken of dit werkt in build.
+		- continue wordt niet gezien als ik in dezelfde game laad, dan terug ga naar main menu, en dan weer wil laden - hij laat geen continue zien en ook geen level progress [in print]. savegame logic goed nakijken.
+- ook moet k het timer event nog uit menu halen --> hij roept het nog aan in de message log kun je het zien.
+- button 4 gaat naar de spa - dat klopt niet
+- als ik 1 level behaal, dan gaan alle andere stages ook op true --> zoek uit waarom.
+- de triggerbox voor level progress is nog niet  toegevoegd in de speeltuin en in het labyrinth.
 ### 30 nov
 - ui gefikst met een master settingsmenu die de widgets switched vanuit daar. moest nog wat fiksen maar nu werkt alles goed. moet nog wel alle blueprints opschonen.
 ### 29nov
