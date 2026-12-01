@@ -1,3 +1,8 @@
+### 1 dec 2026
+- ok de menu knoppen werken nu voor zowel muis als controller. er is alleen 1 probleem als het menu een paar keer aan is geweest, dan verliest hij de HUD. 
+- ook wordt de savegame niet herkend / als er 1 level is gespeeld, dan komt er geen continue in het hoofdmenu.
+### 30 nov
+- ui gefikst met een master settingsmenu die de widgets switched vanuit daar. moest nog wat fiksen maar nu werkt alles goed. moet nog wel alle blueprints opschonen.
 ### 29nov
 - notitie over de savegame: er is inderdaad een savegame altijd, want de usersettings worden ook opgeslagen daarin. misschien is dit niet handig.
 	- aparte savegame gemaakt voor settings - voorzie problemen anders met new games
