@@ -1,3 +1,65 @@
+### 18 dec 2026
+- spa level teleportation gefikst: moest exact, heb het nagerekend door de 2 blueprints afstanden van elkaar af te trekken. ook wat aanpassingen gedaan en een extra offset aan het einde toegevoegd. Die ziet er een beetje wonky uit en stuurt de speler vliegend naar beneden maar dat is OK voor de playthrough en demo.
+- geluiden toegevoeged voor immersie: glijbaan, bouncy balls, rollen.
+- rondje hotel level gespeeld. volgende bugs gevonden:
+	- na de glijbaan blijft de half height van de crouch hangen?
+	- de crouch implement om niet te glichten werkt niet goed. nu uitgehaald, nakijken.
+	- HUD check in menu stoppen dat als hij verdwijnt dat hij iig terugkomt. nog niet achter waarom hij soms verdwijnt. verdwijnt ook zonder widget implement
+	- texture streaming nakijken: mipmaps mogelijk niet goed ingesteld
+	- wallpaper normal texture is scheef geplaatst
+	- trappenhuis collider van de trap is te laag bij beide trappenhuizen
+	- mannequins toevoegen.
+	- de tweede lift vervangen voor een fake - binden aan 2 trappenhuizen met neplift.
+### 17 dec 2026
+- level handling gebeurt in elevator blueprint - dus ook demo level handling
+- glijbaan glijen toegevoegd
+- springplank aangepast
+- trap logica angepast - maar is nu glitchy
+- demo versie aangezet, bijna klaar voor shipping
+### 16 dec 2026
+- taken voor vandaag:
+-  [ ] demo versie maken
+-  [ ]  hotel nakijken op laatste fouten, playtest exporteren
+-  [ ] screenshots maken hotel en posten
+-  [x] I am stuck button reintroduceren voor zowel playtest als demo
+-  versie nr in gameinstancemanager geintroduceerd via versionTxt. verschijnt in MENU
+### 15 dec 2026
+- vrijstaande badkuip blokkeerde de lichtbuild. er uit gehaald.
+- level nagelopen op evt fouten of blokkade, zaten een paar doorgangen scheef door laatste toevoegingen.
+### 11-12-2026
+- poolroom bijna af - textures toegevoegd en meshes gefinetuned.
+- moet poolroom texture nog seamless maken
+- moet niagara checken
+- poolroom mosaiek nog mken / instellen
+- poolroom lichtjes nog toevoegen
+### 08 dec 2026
+- veel toegevoegd aan hotel level. moet nog rose petals decal in rose hal met bad toevoegen.
+- moet nog veel collisions checken nieuwe meshes. rondjes lopen. collision zichtbaar maken. 
+- veel lichten nog te fel. 
+- lichtbakken lukt niet door crash: uitzoeken wat het veroorzaakt. 
+- sommige tegels zijn nog niet roze in hotel level.
+- paths zijn nog niet afgebakend, speler kan nog overal uitlopen. fiksen.
+### 07 dec 2026
+- VEEL meshes toegevoegd --> collisions nog niet aangepast.
+	- poolroom
+	- hall L en R enkelvoud
+	- hall corner
+	- hall trappenhuis 2x
+- besloten om niet autogenerate te gaan gebruiken. Level moest gisteren klaar zijn. toewerken naar eindproduct. 
+- julia, jana en aleksandar gevraagd als playtesters. 3 meer kiezen. volgende week opsturen. hoe dan ook.
+- sfeer veranderd. moet tegels nog roze maken of meer shiny. meer naar dreamcore aesthetics.
+- moet vrijdag de planning aanpassen voor aankomende weken. CCC is al over 3 weken, dan MOET er een werkbare copy op steam staan. uiterlijk einde volgende week dus een playtest uploaden op steam!
+### 04 dec 2026
+- moest wat tweaken in hotelblockmanagement omdat ik parents gebruik nu: de parents hebben zelf een positie waardoor het spawnen nu met specifieke offsets moet gebeuren. Het is wel handiger als objecten in een parent zitten om makkelijk te kunnen ordenen en verwijderen.
+- omdat for each loop niet / slecht werkt in editor, edit ik met spawnen in editor en ctrl+z. zo hoef ik niet elke keer alles handmatig te verwijderen. het kan ook anders, maar is bewerkelijker.
+### 2 dec 2026
+- menuingame aangepast, opletten of HUD nog ssteeds verdwijnt on close
+- zie ook nu geen issues meer in savegame: init toegevoegd zodat de savegame ofwel bij het opslaan van progress, of wel bij het opslaaan van level data gebeurt [maar is in principe altijd progress].
+- hotel level check in de lift verloopt niet goed:  hij gaat naar het hotel ook als het hotel op false staat [kan dat zien].
+- nieuw idee gekregen: delen van de oude levels terug laten komen in het hotel level: de pool, labyrinth, playground en hallway, maar dan alleen details, en maak het vreemd / liminal
+- ik heb een aantal actors nu allemaal onder de parents gezet maar nu zijn veel orientaties en posities niet meer goed. daar moet ik even naar kijken. denk ff aanpassen miss world vs local position.
+- 2 nieuwe hallways gemaakt met maar 1 kant een deur. nog te implementeren.
+
 ### 1 dec 2026
 - ok de menu knoppen werken nu voor zowel muis als controller. er is alleen 1 probleem als het menu een paar keer aan is geweest, dan verliest hij de HUD. 
 - ook wordt de savegame niet herkend / als er 1 level is gespeeld, dan komt er geen continue in het hoofdmenu.
