@@ -31,3 +31,5 @@ https://elephant.art/just-between-us-what-is-the-secret-appeal-of-liminal-spaces
 https://www.trashmag.xyz/online-pub/liminal-space-in-the-2020s
 structural deviations and uncanny valley : https://www.sciencedirect.com/science/article/pii/S0272494422000895?via%3Dihub
 liminal spaces and how they play with your brain: https://cbaltico.edu.mx/diario/arte-y-cultura/liminal-spaces-and-how-they-play-with-your-brain/
+
+### Peers

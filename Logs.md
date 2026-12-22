@@ -1,3 +1,10 @@
+### 21 dec 2026
+wukashian playthrough:
+- had ook de ui overlay die steeds verdween. Ben er denk ik achter waarom: had een button gemapt voor sluiten [b, wat ook crouch is]. deze button echter was verkeerd gebruikt en moet helemaal niet gemapt worden. sluiten van de menus wordt via de UI zelf beheerd. er uit gehaald #fixed
+- animation sequences in actors weggehaald. Na langer spelen liepen ze vaak vast. in plaats daarvan een timeline systeem met lerp gemaakt.
+- cookie toegevoegd als de speler meer dan 15 rondjes maakt in de hallway levels. 2 verschilende outcomes. 
+### 20 dec 2026
+- hotel gevonden waar ik de foto van heb: https://commons.wikimedia.org/wiki/File:Long_Royal_York_Hallway.jpg - Fairmont Royal York hotel
 ### 18 dec 2026
 - spa level teleportation gefikst: moest exact, heb het nagerekend door de 2 blueprints afstanden van elkaar af te trekken. ook wat aanpassingen gedaan en een extra offset aan het einde toegevoegd. Die ziet er een beetje wonky uit en stuurt de speler vliegend naar beneden maar dat is OK voor de playthrough en demo.
 - geluiden toegevoeged voor immersie: glijbaan, bouncy balls, rollen.
@@ -10,6 +17,7 @@
 	- trappenhuis collider van de trap is te laag bij beide trappenhuizen
 	- mannequins toevoegen.
 	- de tweede lift vervangen voor een fake - binden aan 2 trappenhuizen met neplift.
+- jana playthrough: was erg enthousiast, heeft een paar bugs gevonden OA ui overlay. zie ander bugs in Footlocker teamweek boekje.
 ### 17 dec 2026
 - level handling gebeurt in elevator blueprint - dus ook demo level handling
 - glijbaan glijen toegevoegd

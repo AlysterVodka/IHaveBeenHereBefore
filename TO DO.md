@@ -3,6 +3,7 @@
 - [ ] bugfixes
 - [ ] extra: bonus levels / easter eggs
 - [ ] jump geluid passen bij ondergrond
+- [ ] achievements in de game zetten [denk aan hoe, miss een soort dagboek in het menu? DREAM DIARY]
 
 #### zondag 21-12:
 - video maken van bouncy balls voor instagram
@@ -48,7 +49,7 @@
 - [ ] HUD check in menu stoppen dat als hij verdwijnt dat hij iig terugkomt. nog niet achter waarom hij soms verdwijnt. verdwijnt ook zonder widget implement
 - [ ] texture streaming nakijken: mipmaps mogelijk niet goed ingesteld
 - [ ] wallpaper normal texture is scheef geplaatst
-- [ ] trappenhuis collider van de trap is te laag bij beide trappenhuizen
+- [x] trappenhuis collider van de trap is te laag bij beide trappenhuizen
 - [ ] mannequins toevoegen.
 - [ ] de tweede lift vervangen voor een fake - binden aan 2 trappenhuizen met neplift.
 - [ ] de donkere kamer met rommel moet meer divers + de luxe kamer met bad moet meer divers
@@ -88,8 +89,12 @@ player blueprint - zie rood vak
 - [ ] level 3
 - [ ] level 4
 - [ ] level 5 - uitgespeeld
+- [ ] langer dan een uur gespeeld
+- [ ] langer dan 2 uur gespeeld
+- [ ] langer dan 5 uur gespeeld
 #### level specifiek - lvl 2
 - [ ] glijbaan
+- [ ] springplank
 - [ ] onder het level geglitched
 #### level 3
 - [ ] bouncy balls
