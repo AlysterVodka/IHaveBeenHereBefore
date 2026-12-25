@@ -3,6 +3,9 @@ wukashian playthrough:
 - had ook de ui overlay die steeds verdween. Ben er denk ik achter waarom: had een button gemapt voor sluiten [b, wat ook crouch is]. deze button echter was verkeerd gebruikt en moet helemaal niet gemapt worden. sluiten van de menus wordt via de UI zelf beheerd. er uit gehaald #fixed
 - animation sequences in actors weggehaald. Na langer spelen liepen ze vaak vast. in plaats daarvan een timeline systeem met lerp gemaakt.
 - cookie toegevoegd als de speler meer dan 15 rondjes maakt in de hallway levels. 2 verschilende outcomes. 
+- WTF: build heeft geen werkende mouse look #fixed. build had de mouse multiplier op 0 gezet. nu in savegame standaard waarden gezet zodat dat niet weer vastloopt.
+	- miss even checken dat het ook direct in de savegame wordt opgeslagen bij het opslaan in het menu!
+	
 ### 20 dec 2026
 - hotel gevonden waar ik de foto van heb: https://commons.wikimedia.org/wiki/File:Long_Royal_York_Hallway.jpg - Fairmont Royal York hotel
 ### 18 dec 2026
