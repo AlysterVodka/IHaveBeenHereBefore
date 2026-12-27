@@ -2,6 +2,7 @@
 - microsoft autologon aangezet op de skikk GUEST. pw ingesteld, linker heup kijken voor tip. shell:startup om in de startup map te komen
 - auto start game
 - gamebar er uit gesloopt
+- ook login naam veranderd zodat overal nu guest staat
 ### 21 dec 2026
 wukashian playthrough:
 - had ook de ui overlay die steeds verdween. Ben er denk ik achter waarom: had een button gemapt voor sluiten [b, wat ook crouch is]. deze button echter was verkeerd gebruikt en moet helemaal niet gemapt worden. sluiten van de menus wordt via de UI zelf beheerd. er uit gehaald #fixed
