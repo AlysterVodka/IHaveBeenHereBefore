@@ -1,3 +1,10 @@
+### 27 dec 2027
+- savegame mogelijk niet correct : als de game al een keer gespeeld is, dan kan de speler niet meer het level eindigen, zelfs niet als die een nieuwe game begint
+- speler kan door de vloer als de pooldoor getriggered is zelfs als die geblokkeerd wordt
+- knop blijft groen zelfs als de speler een nieuwe game start
+	- lijkt er op dat de savegame niet goed werkt ---> check new game
+- savegame gereset bij het starten van een nieuwe game
+- triggers verkeerd gebruikt: remnants van oude triggers in de game die niet meer gebruikt worden. niet er uit gehaald nog. gebruik nu een blueprint. Let op, dez eblueprint zit in meerdere levels, had per ongeluk een build gemaakt waarbij alles naar het laatste level ging
 ### 25 dec 2026
 - microsoft autologon aangezet op de skikk GUEST. pw ingesteld, linker heup kijken voor tip. shell:startup om in de startup map te komen
 - auto start game
